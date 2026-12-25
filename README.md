@@ -1,4 +1,4 @@
-# Due Next
+# DueNext
 
 Due Next is a planner for students that keeps track of assignments and shows what to work on first, based on due date and importance.
 
